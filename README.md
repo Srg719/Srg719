@@ -1,0 +1,49 @@
+<div align="center">
+  <img src="./assets/banner.svg" alt="SRG" width="100%" />
+</div>
+
+<br />
+
+### About
+
+Computer Science & Engineering student interested in **artificial intelligence**, **machine learning**, **brain-computer interfaces (BCI)**, and **cybersecurity**. I enjoy building practical projects in signal processing, systems programming, and software engineering.
+
+---
+
+### Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Srg719/voxshield">voxshield</a></h4>
+      <sub><code>Python</code> · <code>Real-Time DSP</code> · <code>Audio Privacy</code></sub>
+      <p>
+        Real-time DSP voice and accent anonymiser using non-linear McAdams formant warping, a 3-voice harmoniser, and zero-glottal vocoding.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Srg719/Ultimate-Alarm">Ultimate-Alarm</a></h4>
+      <sub><code>C# / .NET</code> · <code>Windows Systems</code></sub>
+      <p>
+        Zero-dependency Windows 10/11 alarm engine running as a <code>LocalSystem</code> service with multi-output WASAPI audio, kernel RTC wake timers, and DSP ringtones.
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Tools & Technologies
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=38bdf8" alt="Python" />
+  <img src="https://img.shields.io/badge/C%2B%2B-0d1117?style=flat-square&logo=cplusplus&logoColor=a78bfa" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23-0d1117?style=flat-square&logo=sharp&logoColor=38bdf8" alt="C#" />
+  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=a78bfa" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=38bdf8" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Kaggle-0d1117?style=flat-square&logo=kaggle&logoColor=a78bfa" alt="Kaggle" />
+  <img src="https://img.shields.io/badge/Django-0d1117?style=flat-square&logo=django&logoColor=38bdf8" alt="Django" />
+  <img src="https://img.shields.io/badge/Kali_Linux-0d1117?style=flat-square&logo=kalilinux&logoColor=a78bfa" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/FFmpeg-0d1117?style=flat-square&logo=ffmpeg&logoColor=38bdf8" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=a78bfa" alt="Git" />
+</div>
