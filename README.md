@@ -6,7 +6,7 @@
 
 ### About
 
-Computer Science & Engineering student interested in **artificial intelligence**, **machine learning**, **brain-computer interfaces (BCI)**, and **cybersecurity**. I enjoy building practical projects in signal processing, systems programming, and software engineering.
+Computer Science & Engineering student interested in **artificial intelligence**, **machine learning**, **brain-computer interfaces (BCI)**, and **cybersecurity**. I enjoy building practical projects in signal processing, computer vision, systems programming, and software engineering.
 
 ---
 
@@ -15,17 +15,33 @@ Computer Science & Engineering student interested in **artificial intelligence**
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4><a href="https://github.com/Srg719/Real-Time-WC_bremover">Real-Time-WC_bremover</a></h4>
+      <sub><code>Python</code> · <code>ONNX DirectML</code> · <code>Video Matting</code></sub>
+      <p>
+        Zero-leak, pre-calibrated real-time AI webcam background studio combining RobustVideoMatting ONNX, 1-click room/face/body calibration, hair colour unmixing, and an Ultimate Dark OLED UI.
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/Srg719/voxshield">voxshield</a></h4>
       <sub><code>Python</code> · <code>Real-Time DSP</code> · <code>Audio Privacy</code></sub>
       <p>
         Real-time DSP voice and accent anonymiser using non-linear McAdams formant warping, a 3-voice harmoniser, and zero-glottal vocoding.
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Srg719/Ultimate-Alarm">Ultimate-Alarm</a></h4>
       <sub><code>C# / .NET</code> · <code>Windows Systems</code></sub>
       <p>
         Zero-dependency Windows 10/11 alarm engine running as a <code>LocalSystem</code> service with multi-output WASAPI audio, kernel RTC wake timers, and DSP ringtones.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Research &amp; Next Up</h4>
+      <sub><code>PyTorch</code> · <code>BCI / EEG</code> · <code>Kaggle</code></sub>
+      <p>
+        Working on real-time signal processing and deep learning pipelines (EEG/BCI motor imagery classification and speaker verification benchmarks).
       </p>
     </td>
   </tr>
@@ -41,6 +57,8 @@ Computer Science & Engineering student interested in **artificial intelligence**
   <img src="https://img.shields.io/badge/C%23-0d1117?style=flat-square&logo=sharp&logoColor=38bdf8" alt="C#" />
   <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=a78bfa" alt="JavaScript" />
   <img src="https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=38bdf8" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/ONNX-0d1117?style=flat-square&logo=onnx&logoColor=a78bfa" alt="ONNX" />
+  <img src="https://img.shields.io/badge/OpenCV-0d1117?style=flat-square&logo=opencv&logoColor=38bdf8" alt="OpenCV" />
   <img src="https://img.shields.io/badge/Kaggle-0d1117?style=flat-square&logo=kaggle&logoColor=a78bfa" alt="Kaggle" />
   <img src="https://img.shields.io/badge/Django-0d1117?style=flat-square&logo=django&logoColor=38bdf8" alt="Django" />
   <img src="https://img.shields.io/badge/Kali_Linux-0d1117?style=flat-square&logo=kalilinux&logoColor=a78bfa" alt="Kali Linux" />
