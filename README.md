@@ -31,21 +31,45 @@ Computer Science & Engineering student interested in **artificial intelligence**
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h4><a href="https://github.com/Srg719/AutoSmartLauncher">AutoSmartLauncher</a></h4>
+      <sub><code>C# / .NET</code> · <code>Win32 / Security</code> · <code>RTC Wake</code></sub>
+      <p>
+        Zero-dependency Windows x64 smart app launcher, media scheduler, and screen clicker with kernel RTC wake, <code>SmartIdle</code> CPU/RAM awareness, and CWE-mapped hardening.
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/Srg719/Ultimate-Alarm">Ultimate-Alarm</a></h4>
       <sub><code>C# / .NET</code> · <code>Windows Systems</code></sub>
       <p>
         Zero-dependency Windows 10/11 alarm engine running as a <code>LocalSystem</code> service with multi-output WASAPI audio, kernel RTC wake timers, and DSP ringtones.
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h4>Research &amp; Next Up</h4>
-      <sub><code>PyTorch</code> · <code>BCI / EEG</code> · <code>Kaggle</code></sub>
+      <h4><a href="https://github.com/Srg719/repo-to-promo">repo-to-promo</a></h4>
+      <sub><code>Python</code> · <code>FFmpeg</code> · <code>Dev Tools</code></sub>
       <p>
-        Working on real-time signal processing and deep learning pipelines (EEG/BCI motor imagery classification and speaker verification benchmarks).
+        Turns any GitHub repository URL or local project into a 19-second launch promo MP4 and README-ready GIF.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Srg719/Presentation-Studio">Presentation-Studio</a></h4>
+      <sub><code>Python</code> · <code>AI Workflow</code> · <code>Desktop Studio</code></sub>
+      <p>
+        Native Windows presentation studio featuring 40 templates, guided Gemini/ChatGPT script &amp; image workflow, Morph animations, and PPTX/PDF/Word export.
       </p>
     </td>
   </tr>
 </table>
+
+---
+
+### Research &amp; Next Up
+
+<sub><code>PyTorch</code> · <code>BCI / EEG</code> · <code>Kaggle</code></sub>
+
+Working on real-time signal processing and deep learning pipelines — focusing on EEG/BCI motor imagery classification and speaker verification benchmarks.
 
 ---
 
