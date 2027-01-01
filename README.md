@@ -61,6 +61,22 @@ Computer Science & Engineering student interested in **artificial intelligence**
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Srg719/DevTube">DevTube</a></h4>
+      <sub><code>JavaScript</code> · <code>Chrome MV3</code> · <code>Gemini API</code></sub>
+      <p>
+        Distraction-free YouTube study workstation for CS, AI/ML &amp; engineering students with a Watch Time Wellbeing ring, curated RSS Research Feed, Study Plan notes, and isolated Gemini AI filter.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Srg719/Quick-YT-Unsubscriber">Quick-YT-Unsubscriber</a></h4>
+      <sub><code>JavaScript</code> · <code>Chrome MV3</code> · <code>Productivity</code></sub>
+      <p>
+        Lightweight Manifest V3 Chrome extension to scan, filter, AI-classify, back up, and bulk-unsubscribe YouTube channels with live verification.
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
